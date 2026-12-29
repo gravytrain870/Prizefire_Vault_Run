@@ -1,0 +1,8 @@
+<resources>
+    <style name="GameTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">#090b16</item>
+        <item name="android:colorAccent">#ff994d</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
